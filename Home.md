@@ -3,6 +3,6 @@ I'm going to convert my notes from google docs to wiki style, similar to [Angrav
 
 # Lectures
 * L1 - Class Overview and Big Picture. Logistical lecture, quotes from past students, no material on class related topics. I thought class started at 2:30 and was 30 minutes late, was a good way to start the semester.
-* L2 - x86 Instruction Set Architecture (ISA): Introduction and Instructions
+* L2 - [x86 Instruction Set Architecture (ISA)](https://github.com/mgpixel/ECE-391/wiki/x86-Instruction-Set-Architecture-(ISA))
 
 # Discussions
