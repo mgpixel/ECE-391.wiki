@@ -24,5 +24,5 @@ Since you have a limited number of registers to work with compared to variables 
 
 4 of the registers (ones that end in X) can also be accessed with more granularity, with the 8 bit (**AH, AL**) and 16 bit (**AX**) registers of **EAX** as examples. You can also manipulate **ESP** and **EBP** either manually or through push and pop instructions.
 <p align="center">
-  <img width="300" height="150" src="https://user-images.githubusercontent.com/23409062/82364624-21a88f00-99d5-11ea-9c74-db0484f7bbf4.gif">
+  <img width="300" height="150" src="https://user-images.githubusercontent.com/23409062/82366419-c62bd080-99d7-11ea-9f0c-6eeb677dfb70.gif">
 </p>
